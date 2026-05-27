@@ -40,7 +40,7 @@
     "fumadocs-ui": "16.7.7",
     "hast-util-to-jsx-runtime": "^2.3.6",
     "lucide-react": "^1.8.0",
-    "lucide-static": "^0.556.0",
+    "lucide-static": "^1.16.0",
     "react": "catalog:",
     "react-dom": "catalog:",
     "remark": "^15.0.1",
