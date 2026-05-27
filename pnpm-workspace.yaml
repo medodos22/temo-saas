@@ -32,7 +32,7 @@ catalog:
   '@vitejs/plugin-react': ^6.0.1
   autoprefixer: ^10.4.14
   axios: npm:redaxios@0.5.1
-  axe: ^11.0.2
+  axe: ^13.0.0
   cabin: ^11.0.3
   clsx: 2.1.1
   cors: ^2.8.5
