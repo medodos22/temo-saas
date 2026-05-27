@@ -2,8 +2,6 @@ import { createFileRoute } from "@tanstack/react-router"
 import { useState, useEffect, useRef, useCallback } from "react"
 import { Tv, ArrowLeft, ArrowRight, XCircle } from "lucide-react"
 import { useSocket } from "@/lib/hooks/use-socket"
-import { ScreencastClient } from "@open-wa/screencaster/client"
-import type { NavStateMessage } from "@open-wa/screencaster/client"
 import { getApiUrl } from "@/lib/api-client"
 import { z } from "zod"
 

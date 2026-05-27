@@ -12,10 +12,7 @@
  * 4. meta tag (owa-api-url)
  * 5. Current window origin (same host:port)
  */
-export { SocketClient } from "@open-wa/socket-client"
 export type { Client, ClientMethods } from "@open-wa/socket-client"
-
-import { SocketClient } from "@open-wa/socket-client"
 
 const STORAGE_KEY = "wa-dashboard-connection"
 
