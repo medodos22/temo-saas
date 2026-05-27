@@ -91,7 +91,7 @@ catalogs:
       specifier: ^10.9.1
       version: 10.9.2
     typescript:
-      specifier: ^6.0.2
+      specifier: ^6.0.3
       version: 6.0.3
     uuid:
       specifier: ^9.0.0
