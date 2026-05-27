@@ -35,7 +35,7 @@
     "class-variance-authority": "^0.7.1",
     "flexsearch": "^0.8.212",
     "fumadocs-core": "16.7.7",
-    "fumadocs-mdx": "14.2.11",
+    "fumadocs-mdx": "15.0.9",
     "fumadocs-typescript": "^5.2.4",
     "fumadocs-ui": "16.7.7",
     "hast-util-to-jsx-runtime": "^2.3.6",
